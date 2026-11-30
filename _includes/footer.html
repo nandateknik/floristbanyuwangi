@@ -1,0 +1,26 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand footer-brand" href="{{ '/' | relative_url }}"><span class="brand-flower">✿</span><span class="brand-name">DAIZY<span>FLORIST BANYUWANGI</span></span></a>
+      <p class="footer-intro">Setiap bunga punya cerita. Temukan papan bunga dan buket untuk menyampaikan pesan di momen istimewa.</p>
+    </div>
+    <div><h3>Jelajahi</h3>
+      <a href="{{ '/tentang-kami/' | relative_url }}">Tentang Kami</a>
+      <a href="{{ '/produk/' | relative_url }}">Katalog Produk</a>
+      <a href="{{ '/cara-pemesanan/' | relative_url }}">Cara Pemesanan</a>
+      <a href="{{ '/artikel/' | relative_url }}">Artikel</a>
+    </div>
+    <div><h3>Hubungi</h3>
+      <a href="https://wa.me/{{ site.whatsapp }}" target="_blank" rel="noopener">WhatsApp: +62 851-2416-8225</a>
+      <a href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram: @daizyflorist</a>
+      <p>Jl. Yos Sudarso, Klatak, Banyuwangi</p>
+      <p>08.00–20.00 WIB*</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year></span> Daizy Florist Banyuwangi.</span>
+    <span><a href="{{ '/privacy-policy/' | relative_url }}">Kebijakan Privasi</a> · <a href="{{ '/faq/' | relative_url }}">FAQ</a></span>
+  </div>
+  <div class="container footer-note">*Hari operasional dan detail layanan dikonfirmasi langsung melalui WhatsApp.</div>
+</footer>
+<a class="floating-wa" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Halo Daizy Florist, saya ingin bertanya tentang produk bunga.' | url_encode }}" target="_blank" rel="noopener" aria-label="Chat Daizy Florist melalui WhatsApp"><span class="wa-icon">◉</span><span>Chat WhatsApp</span></a>

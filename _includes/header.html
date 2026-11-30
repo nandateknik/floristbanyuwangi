@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Daizy Florist Banyuwangi, beranda">
+      <span class="brand-flower">✿</span>
+      <span class="brand-name">DAIZY<span>FLORIST BANYUWANGI</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Buka navigasi" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+      <a href="{{ '/' | relative_url }}">Beranda</a>
+      <a href="{{ '/tentang-kami/' | relative_url }}">Tentang</a>
+      <a href="{{ '/produk/' | relative_url }}">Produk</a>
+      <a href="{{ '/galeri/' | relative_url }}">Galeri</a>
+      <a href="{{ '/artikel/' | relative_url }}">Artikel</a>
+      <a href="{{ '/kontak/' | relative_url }}">Kontak</a>
+      <a class="nav-cta" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Halo Daizy Florist, saya ingin konsultasi produk bunga.' | url_encode }}" target="_blank" rel="noopener">Pesan via WA ↗</a>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,49 @@
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Florist",
+  "@id": "{{ site.url }}{{ site.baseurl }}/#business",
+  "name": "Daizy Florist Banyuwangi",
+  "alternateName": "Daizy Florist",
+  "url": "{{ site.url }}{{ site.baseurl }}/",
+  "description": "Toko bunga di Banyuwangi yang menyediakan papan bunga ucapan dan buket bunga untuk berbagai momen.",
+  "telephone": "+6285124168225",
+  "image": "{{ site.default_image }}",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. Yos Sudarso, Klatak",
+    "addressLocality": "Banyuwangi",
+    "addressRegion": "Jawa Timur",
+    "addressCountry": "ID"
+  },
+  "sameAs": ["https://www.instagram.com/daizyflorist/"]
+}
+</script>
+{% endif %}
+{% if page.schema_type == "Product" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": {{ page.product_name | jsonify }},
+  "description": {{ page.product_description | jsonify }},
+  "image": {{ page.image | jsonify }},
+  "brand": {"@type": "Brand", "name": "Daizy Florist Banyuwangi"},
+  "category": {{ page.product_category | jsonify }}
+}
+</script>
+{% endif %}
+{% if page.breadcrumbs %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type":"ListItem","position":1,"name":"Beranda","item":"{{ '/' | absolute_url }}"},
+    {"@type":"ListItem","position":2,"name":{{ page.breadcrumb_parent | default: "Halaman" | jsonify }},"item":"{{ page.breadcrumb_parent_url | default: '/produk/' | relative_url | absolute_url }}"},
+    {"@type":"ListItem","position":3,"name":{{ page.title | jsonify }},"item":"{{ page.url | absolute_url }}"}
+  ]
+}
+</script>
+{% endif %}

@@ -1,0 +1,26 @@
+title: "Daizy Florist Banyuwangi"
+description: "Daizy Florist Banyuwangi menyediakan papan bunga ucapan dan buket bunga untuk berbagai momen spesial."
+lang: "id"
+timezone: "Asia/Jakarta"
+
+# Ganti USERNAME dengan username GitHub Anda.
+# Repository project site bernama daizy-florist menggunakan baseurl /daizy-florist.
+url: "https://USERNAME.github.io"
+baseurl: "/daizy-florist"
+
+whatsapp: "6285124168225"
+instagram: "https://www.instagram.com/daizyflorist/"
+business_address: "Jl. Yos Sudarso, Klatak, Banyuwangi"
+hours_display: "08.00–20.00 WIB"
+default_image: "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1600&q=85"
+
+permalink: pretty
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
