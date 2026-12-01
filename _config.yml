@@ -5,8 +5,8 @@ timezone: "Asia/Jakarta"
 
 # Ganti USERNAME dengan username GitHub Anda.
 # Repository project site bernama daizy-florist menggunakan baseurl /daizy-florist.
-url: "https://nandateknik.github.io"
-baseurl: "/floristbanyuwangi"
+url: "https://daizyflorist.my.id"
+baseurl: "/"
 
 whatsapp: "6285124168225"
 instagram: "https://www.instagram.com/daizyflorist/"
